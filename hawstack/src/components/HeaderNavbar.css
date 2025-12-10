@@ -1,0 +1,23 @@
+/* Custom background color for the main navbar background (a very dark gray/black) */
+.navbar-custom-dark {
+  background-color: #0c0c0c !important; 
+}
+
+/* Custom styles for the dark "Contact" button */
+.btn-contact-dark {
+  background-color: #262626 !important; /* Dark gray background */
+  border-color: #4d4d4d !important; /* Medium gray border */
+  color: #fff !important;
+}
+
+/* Custom styles for the blue "Talk to Learning Team" button */
+.btn-talk-blue {
+  background-color: #4a90e2 !important; /* The specific blue color from the image */
+  border-color: #4a90e2 !important;
+  color: #fff !important;
+}
+
+/* Specific Red Hat Red color for the text */
+.text-redhat {
+  color: #ee0000 !important;
+}

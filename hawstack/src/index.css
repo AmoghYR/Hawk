@@ -1,0 +1,4 @@
+body { background: #070707; color: #fff; }
+.section-card { background: linear-gradient(135deg,#0f1724, #111); border-radius: 14px; padding: 24px; }
+.hero-gradient { background: linear-gradient(90deg,#0b1220,#15101b); }
+.btn-glow { box-shadow: 0 6px 18px rgba(255,0,85,0.12); }
